@@ -112,10 +112,9 @@ My focus is on becoming a full-stack developer with strong data analytics capabi
 ---
 
 ## Contact
-
-- GitHub: https://github.com/your-username
-- Email: your-email@example.com
-- LinkedIn: https://linkedin.com/in/your-profile
+- phone: 0760518082
+- Email: ennymtshweni03@gmail.com
+- LinkedIn: www.linkedin.com/in/enny-mtshweni
 
 ---
 
