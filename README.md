@@ -12,10 +12,10 @@
 
 ###  About Me
 
--  I'm currently working on: **_[add your current project here]_**
--  I'm currently learning: **React patterns, MongoDB & Firebase, and advanced SQL / Power BI dashboarding**
+-  I'm currently working on: **_futuremebank_**
+-  : **React patterns, MongoDB & Firebase, and advanced SQL / Power BI dashboarding**
 -  Ask me about: **JavaScript, SQL, React, or Power BI dashboards**
--  Fun fact: **_[add your own here]_**
+-  Fun fact: **_Thinking beyond the code_**
 
 ---
 
