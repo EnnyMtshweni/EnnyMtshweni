@@ -1,126 +1,87 @@
 # Enny Mtshweni | Full-Stack Web Developer & Data Analyst
 
 ## About Me
+<h1 align="center">Hi , I'm Enny Mtshweni</h1>
+<h3 align="center">A passionate Full-Stack Web Developer & Data Analyst from South Africa 🇿🇦</h3>
 
-I am a web developer trainee and aspiring data analyst with hands-on experience building real-world projects using HTML, CSS, JavaScript, SQL, and data visualization tools. I focus on building practical, functional applications that solve real problems and reflect industry-level standards.
-
-I work with both front-end development and data analysis, combining technical development skills with analytical thinking to build meaningful digital solutions.
-
----
-
-## Technical Skills
-
-### Front-End Development
-- HTML5 (semantic structure, accessibility)
-- CSS3 (Flexbox, responsive design, layout structuring)
-- JavaScript (DOM manipulation, events, CRUD functionality)
-- Responsive Web Design
-
-### Data & Analytics
-- SQL (data querying, filtering, analysis)
-- Excel (data cleaning and reporting)
-- Power BI (dashboard development and visual storytelling)
-
-### Tools & Workflow
-- Git & GitHub (version control, project hosting)
-- VS Code
-- Local Storage (browser-based persistence)
-- Basic API integration
+<p align="center">
+  <a href="https://ennyportfoliofinal.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-ennyportfoliofinal.netlify.app-0077b6?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/enny-mtshweni" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ennymtshweni03@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0077b6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## Projects
+###  About Me
 
-### Netflix Landing Page Clone
-Recreated the Netflix landing page to replicate a real-world UI structure and improve understanding of layout systems.
-
-**Key Features:**
-- Section-based layout structure
-- Flexbox for alignment and responsiveness
-- Clean UI matching modern streaming platforms
-- Mobile-friendly responsive design
-
-**Technologies:**
-HTML, CSS, Flexbox, Responsive Design
+-  I'm currently working on: **_[add your current project here]_**
+-  I'm currently learning: **React patterns, MongoDB & Firebase, and advanced SQL / Power BI dashboarding**
+-  Ask me about: **JavaScript, SQL, React, or Power BI dashboards**
+-  Fun fact: **_[add your own here]_**
 
 ---
 
-### Task Management App (CRUD Application)
-Built a fully functional task manager that allows users to create, complete, and delete tasks with persistent storage.
+###  Tech Stack
 
-**Key Features:**
-- Add, complete, and delete tasks (CRUD operations)
-- Persistent data using Local Storage
-- Dynamic DOM updates without page reload
-- Clean and minimal UI design
+**Languages**
 
-**Technologies:**
-HTML, CSS, JavaScript, Local Storage
+<img src="https://skillicons.dev/icons?i=python,js,html,css" />
 
----
+**Frontend & Frameworks**
 
-### Global Layoffs Data Analysis (SQL Project)
-Performed data cleaning and exploratory analysis on a global layoffs dataset to identify trends and insights.
+<img src="https://skillicons.dev/icons?i=react,vite,bootstrap,figma" />
 
-**Key Features:**
-- Data cleaning using SQL queries
-- Trend analysis across industries and regions
-- Aggregations and filtering for insights
+**Backend & Databases**
 
-**Technologies:**
-SQL (MySQL/PostgreSQL)
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,firebase,mysql,postgres" />
 
----
+**Data & Analytics**
 
-### Weather App (JavaScript Project)
-Built a weather application that fetches and displays real-time weather data using an external API.
+<img src="https://skillicons.dev/icons?i=python" /> &nbsp;
+<img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_powerbi.svg" width="48" height="48" alt="Power BI" /> &nbsp;
+<img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/tableau-icon.svg" width="48" height="48" alt="Tableau" />
 
-**Key Features:**
-- API integration
-- Dynamic data rendering
-- Search functionality for cities
-- Responsive interface
+**Tools & Workflow**
 
-**Technologies:**
-HTML, CSS, JavaScript, API Integration
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 ---
 
-## Development Focus
+###  Pinned Projects
 
-- Building scalable front-end applications using vanilla JavaScript
-- Strengthening problem-solving through real-world coding challenges
-- Developing data analysis skills for business intelligence and decision-making
-- Improving UI structure and responsive design principles
-
----
-
-## What I Have Built So Far
-
-- Fully functional CRUD applications using JavaScript
-- Responsive landing pages replicating real-world platforms
-- Data analysis projects using SQL
-- API-based applications with dynamic data rendering
-- Dashboard-style thinking through structured UI design
+| Project | Description | Tech | Links |
+|---|---|---|---|
+| **FutureMeBank** | Gamified financial literacy platform for kids 7–17 — dashboard, savings tracker, quizzes, badges | React, Node.js, JavaScript | [Live](https://futuremebank.netlify.app) · [Repo](https://github.com/EnnyMtshweni/futuremebank.app) |
+| **Market Stock App** | Real-time stock lookup via a custom data-fetching hook powered by the Alpha Vantage API | React, JavaScript, Vite | [Live](https://fintrackstockapp.netlify.app) · [Repo](https://github.com/EnnyMtshweni/the-finance-api-integration-app) |
+| **Global Layoffs Analysis** | SQL data cleaning + exploratory analysis on global layoffs (2020–2023), visualised in Power BI & Tableau | SQL, Power BI, Tableau, Python | [Repo / Live](https://ennymtshweni.github.io/Global-Layoffs-Analysis-2020-2023-SQL) |
+| **Urban Thread Store** | E-commerce storefront for a streetwear brand — browsing, cart, checkout flow | React, JavaScript | [Live](https://urbanthreadstore012.netlify.app/) · [Repo](https://github.com/EnnyMtshweni/urban-threads-store.git) |
+| **Airbnb Capstone Project** | Full-stack Airbnb-style booking platform — listings, search, booking flow | React, Node.js | [Live](https://the-capstone-project-airbnb-frontend.onrender.com) · [Repo](https://github.com/EnnyMtshweni/The-Capstone-Project-Airbnb.git) |
+| **Task Management App** | Full CRUD task manager — add/complete/delete tasks with persistent Local Storage | HTML, CSS, JavaScript | _add link_ |
+| **Weather App** | Real-time weather lookup by city via an external API | HTML, CSS, JavaScript, API | _add link_ |
+| **Youtube Clone** | Frontend recreation of YouTube's interface — grid layout, icon integration | HTML, CSS, JavaScript | [Live](https://youtube-clonne2.netlify.app/) · [Repo](https://github.com/EnnyMtshweni/Youtube-Clone) |
+| **Twitter Clone** | Frontend recreation of Twitter's interface — responsive, interactive | HTML, CSS, JavaScript | [Live](https://xtimelinlandingpage.netlify.app) · [Repo](https://github.com/EnnyMtshweni/twitter-home-landing-page-clone) |
+| **Netflix Clone** | Netflix landing page recreation — Flexbox layout, responsive | HTML, CSS | [Live](https://ennymtshweni.github.io/netflix-assignment-1/) · [Repo](https://github.com/EnnyMtshweni/netflix-assignment-1) |
 
 ---
 
-## Career Direction
+###  GitHub Stats
 
-My focus is on becoming a full-stack developer with strong data analytics capability. I am building skills that combine software development and data interpretation to create solutions that are both functional and data-driven.
-
----
-
-## Contact
-- phone: 0760518082
-- Email: ennymtshweni03@gmail.com
-- LinkedIn: www.linkedin.com/in/enny-mtshweni
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=EnnyMtshweni&show_icons=true&theme=tokyonight" height="165" alt="Enny's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EnnyMtshweni&layout=compact&theme=tokyonight" height="165" alt="Top Languages" />
+</p>
 
 ---
 
-## Key Strengths
+###  Connect with Me
 
-- Strong understanding of front-end structure and layout systems
-- Ability to build functional applications using vanilla JavaScript
-- Analytical thinking applied to data and problem-solving
-- Consistent focus on improving code structure and usability
+<p align="left">
+  <a href="https://www.linkedin.com/in/enny-mtshweni" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077b6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/EnnyMtshweni" target="_blank"><img src="https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:ennymtshweni03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://ennyportfoliofinal.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0077b6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=EnnyMtshweni&label=Profile%20views&color=0077b6&style=flat" alt="EnnyMtshweni profile views" />
+</p>
