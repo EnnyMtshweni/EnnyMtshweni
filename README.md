@@ -1,6 +1,4 @@
-# Enny Mtshweni | Full-Stack Web Developer & Data Analyst
 
-## About Me
 <h1 align="center">Hi , I'm Enny Mtshweni</h1>
 <h3 align="center">A passionate Full-Stack Web Developer & Data Analyst from South Africa 🇿🇦</h3>
 
